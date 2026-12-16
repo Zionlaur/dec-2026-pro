@@ -1,0 +1,3 @@
+variable "dummyvariable" {
+  default = "gracetable"
+}
